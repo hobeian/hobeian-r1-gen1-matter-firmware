@@ -6,8 +6,8 @@
       "chipFamily": "ESP32-C3",
       "ota": {
         "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-matter-firmware@main/firmware.bin",
-        "md5": "8d458a78cf86974aa027e41bbdb381cb",
-        "summary": "Build Dec 22 2026 10:48:21 | ESP-IDF v5.5.4 | 1558992 bytes"
+        "md5": "77ca367639a411d15e0f2299e61a30ba",
+        "summary": "Build Dec 22 2026 10:48:21 | ESP-IDF v5.5.4 | 1559696 bytes"
       }
     }
   ]
