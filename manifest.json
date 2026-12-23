@@ -1,13 +1,13 @@
 {
   "name": "R1 Gen1 Matter",
-  "version": "2026-12-23 12:58",
+  "version": "2026-12-23 14:28",
   "builds": [
     {
       "chipFamily": "ESP32-C3",
       "ota": {
         "path": "https://cdn.jsdelivr.net/gh/hobeian/hobeian-r1-gen1-matter-firmware@main/firmware.bin",
-        "md5": "d18f9251ad10d4eb25808afc765bb769",
-        "summary": "Build Dec 23 2026 12:58:20 | ESP-IDF v5.5.4 | 1557440 bytes"
+        "md5": "7a4c4d23dcd7c2610ae6b2c49a812773",
+        "summary": "Build Dec 23 2026 14:28:25 | ESP-IDF v5.5.4 | 1557440 bytes"
       }
     }
   ]
